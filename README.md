@@ -74,7 +74,8 @@ It exits with 1 when a session has waited too long or a copy is damaged.
   `on_session_end(sink)` so the copy leaves the machine at once.
 - LiveKit's PII redaction does not touch this copy. Treat the folder as personal data.
 - If the worker is killed before `on_session_end`, there is nothing to save.
-- Tested with `livekit-agents` 1.9.7, on Windows. I have not run it in production or with real calls.
+- Tested with `livekit-agents` 1.9.7 on Linux (Python 3.11 and 3.12) and Windows (3.12). I have not run it in production or
+  with real calls.
 
 ## Tests
 
